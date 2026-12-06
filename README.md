@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/sahithijuloori/Daily_dSA/tree/master/0904-fruit-into-baskets) |
 | [1929-concatenation-of-array](https://github.com/sahithijuloori/Daily_dSA/tree/master/1929-concatenation-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sahithijuloori/Daily_dSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2418-sort-the-people](https://github.com/sahithijuloori/Daily_dSA/tree/master/2418-sort-the-people) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sahithijuloori/Daily_dSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sahithijuloori/Daily_dSA/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3467-transform-array-by-parity](https://github.com/sahithijuloori/Daily_dSA/tree/master/3467-transform-array-by-parity) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0904-fruit-into-baskets](https://github.com/sahithijuloori/Daily_dSA/tree/master/0904-fruit-into-baskets) |
+| [2418-sort-the-people](https://github.com/sahithijuloori/Daily_dSA/tree/master/2418-sort-the-people) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/sahithijuloori/Daily_dSA/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3945-digit-frequency-score](https://github.com/sahithijuloori/Daily_dSA/tree/master/3945-digit-frequency-score) |
 ## Sliding Window
@@ -49,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2089-find-target-indices-after-sorting-array](https://github.com/sahithijuloori/Daily_dSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2418-sort-the-people](https://github.com/sahithijuloori/Daily_dSA/tree/master/2418-sort-the-people) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/sahithijuloori/Daily_dSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3467-transform-array-by-parity](https://github.com/sahithijuloori/Daily_dSA/tree/master/3467-transform-array-by-parity) |
 ## Counting
@@ -81,4 +84,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/sahithijuloori/Daily_dSA/tree/master/3411-maximum-subarray-with-equal-products) |
+## String
+|  |
+| ------- |
+| [2418-sort-the-people](https://github.com/sahithijuloori/Daily_dSA/tree/master/2418-sort-the-people) |
 <!---LeetCode Topics End-->
